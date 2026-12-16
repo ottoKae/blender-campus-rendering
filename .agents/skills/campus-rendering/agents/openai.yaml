@@ -1,0 +1,4 @@
+interface:
+  display_name: "校园漫游视频制作"
+  short_description: "设计城市地图入校转场，用 Cycles 渲染校园漫游并用 GSAP 和 HyperFrames 合成"
+  default_prompt: "使用 $campus-rendering 将精细版校园模型制作成《漫游韶关学院》，从城市地图进入校园，沿路漫游，以全景收尾，保留中文地点说明和配乐。"
